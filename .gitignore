@@ -1,0 +1,179 @@
+# =============================================
+# CosmosWorks - Git Ignore
+# 只上传代码和文档，忽略构建产物
+# =============================================
+
+# -------------------------------------------
+# 前端项目 - 依赖和构建产物
+# -------------------------------------------
+cosmosworks-web/node_modules/
+cosmosworks-web/dist/
+cosmosworks-web/build/
+cosmosworks-web/.vite/
+cosmosworks-web/coverage/
+
+# 前端锁文件（仅忽略非 npm 的锁文件）
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# 前端构建缓存
+.next/
+.nuxt/
+.svelte-kit/
+.astro/
+.parcel-cache/
+.webpack/
+
+# -------------------------------------------
+# Java - Maven/Gradle 构建产物
+# -------------------------------------------
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# -------------------------------------------
+# Python - 构建产物
+# -------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.eggs/
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv/
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# -------------------------------------------
+# Node.js 通用
+# -------------------------------------------
+node_modules/
+.npm
+.yarn-integrity
+.yarn/
+.cache/
+
+# -------------------------------------------
+# IDE 和编辑器
+# -------------------------------------------
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+
+# -------------------------------------------
+# 操作系统文件
+# -------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.~$*
+
+# Windows 快捷方式
+*.lnk
+*.url
+
+# Linux
+.directory
+
+# -------------------------------------------
+# 日志和临时文件
+# -------------------------------------------
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+.temp/
+.tmp/
+
+# -------------------------------------------
+# 环境变量和敏感文件
+# -------------------------------------------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+secrets.json
+*.secret
+*.credentials
+
+# -------------------------------------------
+# 云和部署配置
+# -------------------------------------------
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+.serverless/
+
+# Docker
+.dockerignore
+
+# -------------------------------------------
+# 压缩包
+# -------------------------------------------
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# -------------------------------------------
+# 数据库
+# -------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
